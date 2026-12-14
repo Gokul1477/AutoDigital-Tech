@@ -1,19 +1,46 @@
 # AutoDigital Tech
 
-Bilingual English/Tamil starter site and publishing workflow for practical technology buying guides.
+A static starter website for practical tech-buying guides aimed at Indian students and beginner creators.
 
-The website is a static HTML/CSS/JS project. Open `index.html` locally to preview.
+## Website
 
-## Included
-- Responsive bilingual landing page with language toggle
-- About, disclosure, privacy, editorial policy and contact pages
-- Three educational buying guides
-- Publishing workflow, 90-day plan, research tracker, content calendar and Instagram starter pack
+- Responsive homepage with an English / தமிழ் toggle
+- Three educational guides: coding keyboards, everyday mice, and a beginner creator desk setup
+- About, affiliate disclosure, privacy, editorial policy and contact pages
+- No active affiliate links, analytics scripts, ad pixels or paid integrations
 
-## Before launch
-- Replace the contact email placeholder with an address you monitor.
-- Review the privacy and disclosure drafts for your actual practices and affiliate program requirements.
-- Update `sitemap.xml` and `robots.txt` with the final deployed URL.
-- Add affiliate links only after approval and verification of each product, seller, destination and disclosure.
+## Operations kit
 
-No affiliate links, tracking scripts, paid integrations or product price claims are included in this starter.
+- `operations/90_DAY_PLAN.md` — staged launch plan
+- `operations/PUBLISHING_WORKFLOW.md` — research, fact-check and approval steps
+- `operations/product_research_tracker.csv` — verification tracker
+- `operations/content_calendar.csv` — initial content calendar
+- `operations/instagram-starter-pack.md` — initial carousel scripts and posting checklist
+
+## Preview locally
+
+Open `index.html` in a browser. This is a static HTML/CSS/JavaScript site; no build command or package installation is required.
+
+## Free GitHub Pages hosting
+
+This repository is public, so GitHub Pages is available on GitHub Free. To publish:
+
+1. Open repository **Settings**.
+2. Select **Pages** in the left sidebar.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch `main` and folder `/(root)`, then click **Save**.
+5. Wait for GitHub Pages to finish its first build. Expected URL: https://gokul1477.github.io/AutoDigital-Tech/
+
+Official setup guide: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+## Required before public launch
+
+- Add a monitored business contact email to `contact.html`, `privacy.html` and any applicable disclosure details.
+- Review legal/policy drafts against the services actually used and the laws/program terms that apply.
+- Replace `YOUR-SITE-URL` in `robots.txt` and `sitemap.xml` with the final Pages URL.
+- Review each English/Tamil page for accuracy. Some supporting pages and article text are presently English-only.
+- Add affiliate links only after publisher approval and after verifying the exact product, seller, destination, terms and disclosure.
+
+## Editorial guardrails
+
+Do not invent prices, ratings, product availability, reviews or hands-on test results. Do not publish monetised links until they have been verified. Human approval is required before publishing promotional content.
